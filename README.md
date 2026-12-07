@@ -49,7 +49,7 @@
 ### Toolbox
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,ts,python,nodejs,fastapi,postgres,redis,mongodb,prisma,docker,nginx,linux,c,react,nextjs&perline=15" alt="Java, TypeScript, Python, Node.js, FastAPI, PostgreSQL, Redis, MongoDB, Prisma, Docker, Nginx, Linux, C, React, Next.js" />
+  <img src="https://skillicons.dev/icons?i=java,ts,python,nodejs,postgres,redis,mongodb,prisma,docker,nginx,linux,c,react,nextjs&perline=15" alt="Java, TypeScript, Python, Node.js, FastAPI, PostgreSQL, Redis, MongoDB, Prisma, Docker, Nginx, Linux, C, React, Next.js" />
 </p>
 
 ### Problem solving
