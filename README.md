@@ -2,7 +2,9 @@
 
 # Hi, I'm Vinay 👋
 
-<a href="https://findintern.tech"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=2F81F7&center=true&vCenter=true&width=560&lines=Full-stack+engineer+who+ships+to+production;Building+FindIntern%2C+internships+for+every+student;OpenMRS+contributor+%C2%B7+LeetCode+Knight" alt="Full-stack engineer who ships to production · Building FindIntern · OpenMRS contributor · LeetCode Knight" /></a>
+**Backend Engineer** building scalable systems, reliable APIs, and production-ready applications.
+
+<a href="https://findintern.tech"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1400&color=2F81F7&center=true&vCenter=true&width=560&lines=Building+FindIntern%2C+internships+for+every+student;OpenMRS+contributor+%C2%B7+LeetCode+Knight" alt="Building FindIntern, internships for every student · OpenMRS contributor · LeetCode Knight" /></a>
 
 <a href="https://findintern.tech"><img src="https://img.shields.io/badge/FindIntern-live-2F81F7?style=flat-square&logo=googlechrome&logoColor=white" alt="FindIntern live" /></a> <a href="https://leetcode.com/u/VinayP-SG/"><img src="https://img.shields.io/badge/LeetCode-Knight%20·%201874-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode Knight 1874" /></a> <a href="https://github.com/openmrs"><img src="https://img.shields.io/badge/OpenMRS-contributor-00A0DC?style=flat-square&logo=github&logoColor=white" alt="OpenMRS contributor" /></a> <a href="https://linkedin.com/in/vinaykpal"><img src="https://img.shields.io/badge/LinkedIn-vinaykpal-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:palvk334@gmail.com"><img src="https://img.shields.io/badge/Email-palvk334%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
@@ -47,7 +49,7 @@
 ### Toolbox
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,c,ts,python,react,nextjs,nodejs,fastapi,postgres,redis,mongodb,prisma,docker,nginx,linux&perline=15" alt="Java, C, TypeScript, Python, React, Next.js, Node.js, FastAPI, PostgreSQL, Redis, MongoDB, Prisma, Docker, Nginx, Linux" />
+  <img src="https://skillicons.dev/icons?i=java,ts,python,nodejs,fastapi,postgres,redis,mongodb,prisma,docker,nginx,linux,c,react,nextjs&perline=15" alt="Java, TypeScript, Python, Node.js, FastAPI, PostgreSQL, Redis, MongoDB, Prisma, Docker, Nginx, Linux, C, React, Next.js" />
 </p>
 
 ### Problem solving
